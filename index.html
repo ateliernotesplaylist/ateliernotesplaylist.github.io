@@ -7,6 +7,14 @@
 <meta name="theme-color" content="#F6F0E4" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16120E" media="(prefers-color-scheme: dark)">
 <meta name="naver-site-verification" content="d847f45a5abc9b83a9a0fb14771a7fb17ded3b7a" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HVSTVDV4VK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HVSTVDV4VK');
+</script>
 <meta name="description" content="Atelier notes 공식 채널 — 카페·매장에서 유튜브 스트리밍으로 편하게 틀어 주는 빈티지 재즈 &amp; 인디 팝 플레이리스트. 매장 재생 안내, 상황별 추천 플레이리스트, 발매 앨범을 소개합니다.">
 <meta property="og:title" content="Atelier notes · 카페 BGM 안내">
 <meta property="og:description" content="당신의 하루에 기분 좋은 색을 더하는 작은 음악 작업실 — 빈티지 재즈 &amp; 인디 팝 플레이리스트.">
@@ -1892,6 +1900,41 @@ html[lang="en"] .footer-tagline { font-family: var(--font-display); font-weight:
   });
 
   applyLang(readLang(), false);
+})();
+</script>
+
+<!-- GA4 outbound click tracking (YouTube · Instagram · 발매 앨범) -->
+<script>
+(function () {
+  function platformOf(url) {
+    if (url.indexOf('youtube.com') !== -1) return 'youtube';
+    if (url.indexOf('instagram.com') !== -1) return 'instagram';
+    return 'other';
+  }
+
+  document.addEventListener('click', function (e) {
+    var node = e.target;
+    while (node && node !== document && !(node.tagName && node.tagName.toLowerCase() === 'a')) {
+      node = node.parentNode;
+    }
+    if (!node || node === document) return;
+
+    var url = node.href || '';
+    if (!/^https?:/i.test(url)) return;
+    if (url.indexOf(window.location.origin) === 0) return;
+
+    var label = (node.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 80);
+    if (!label) label = (node.getAttribute('aria-label') || node.getAttribute('title') || '').trim().slice(0, 80);
+
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', 'outbound_click', {
+        link_url: url,
+        link_label: label,
+        link_platform: platformOf(url),
+        transport_type: 'beacon'
+      });
+    }
+  }, true);
 })();
 </script>
 </body>
