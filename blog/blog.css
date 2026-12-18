@@ -818,6 +818,22 @@ button { font: inherit; color: inherit; }
   line-height: 1.6;
   color: var(--ink-3);
 }
+@media (max-width: 560px) {
+  .tracklist th,
+  .tracklist td { padding: 11px 10px; }
+  .tracklist th.num,
+  .tracklist td.num { width: 2em; font-size: 14px; }
+  .tracklist th.time-cell,
+  .tracklist td.time-cell { width: 3.6em; }
+  .tracklist .t-time { font-size: 13px; }
+  .tracklist .t-title { font-size: 15px; }
+}
+@media (max-width: 380px) {
+  .brand { gap: 8px; }
+  .brand-word { font-size: 16px; }
+  .top-nav a { font-size: 12.5px; padding: 6px 8px; }
+  .top-nav a.nav-yt { padding: 6px 10px; }
+}
 
 /* ---------- FAQ ---------- */
 .faq {
