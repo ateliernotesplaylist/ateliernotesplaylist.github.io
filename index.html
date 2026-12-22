@@ -1383,6 +1383,14 @@ html[lang="en"] .footer-tagline { font-family: var(--font-display); font-weight:
             </svg>
             <span data-i18n="hero.ctaInstagram">Instagram</span>
           </a>
+          <a class="btn btn--gold" href="https://buymeacoffee.com/ateliernotes" target="_blank" rel="noopener noreferrer">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M4.6 9.6h11.8v5.1a4.4 4.4 0 0 1-4.4 4.4H9a4.4 4.4 0 0 1-4.4-4.4V9.6Z"/>
+              <path d="M16.4 11.1h1.7a2.6 2.6 0 0 1 0 5.2h-2"/>
+              <path d="M8.4 6.4c-1-1.2.9-2 0-3.2M12.2 6.4c-1-1.2.9-2 0-3.2"/>
+            </svg>
+            <span data-i18n="hero.ctaCoffee">커피 한 잔 응원하기</span>
+          </a>
         </div>
 
         <p class="hero-owner">
@@ -1819,7 +1827,7 @@ html[lang="en"] .footer-tagline { font-family: var(--font-display); font-weight:
     </div>
 
     <div class="footer-side">
-      <nav class="footer-links" aria-label="YouTube, Instagram, Blog &amp; Naver Blog">
+      <nav class="footer-links" aria-label="YouTube, Instagram, Blog, Naver Blog &amp; Buy Me a Coffee">
         <a href="https://www.youtube.com/@atelier_notes" target="_blank" rel="noopener noreferrer">
           <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6.8v10.4a.9.9 0 0 0 1.37.77l8.3-5.2a.9.9 0 0 0 0-1.54l-8.3-5.2A.9.9 0 0 0 9 6.8Z" fill="currentColor"/></svg>
           <span>YouTube · @atelier_notes</span>
@@ -1846,6 +1854,14 @@ html[lang="en"] .footer-tagline { font-family: var(--font-display); font-weight:
           </svg>
           <span data-i18n="footer.naverblog">한글 블로그 · Naver Blog</span>
         </a>
+        <a href="https://buymeacoffee.com/ateliernotes" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M4.6 9.6h11.8v5.1a4.4 4.4 0 0 1-4.4 4.4H9a4.4 4.4 0 0 1-4.4-4.4V9.6Z"/>
+            <path d="M16.4 11.1h1.7a2.6 2.6 0 0 1 0 5.2h-2"/>
+            <path d="M8.4 6.4c-1-1.2.9-2 0-3.2M12.2 6.4c-1-1.2.9-2 0-3.2"/>
+          </svg>
+          <span data-i18n="footer.coffee">Buy Me a Coffee · 응원하기</span>
+        </a>
       </nav>
       <p class="footer-copy">© 2026 Atelier notes</p>
       <a class="footer-top" href="#top" data-i18n="footer.top">맨 위로 ↑</a>
@@ -1869,6 +1885,7 @@ html[lang="en"] .footer-tagline { font-family: var(--font-display); font-weight:
     'hero.note': 'Vintage jazz & indie pop playlists for cafés and shops — AI-assisted tracks, chosen and sequenced by hand',
     'hero.ctaYoutube': 'Visit YouTube',
     'hero.ctaInstagram': 'Instagram',
+    'hero.ctaCoffee': 'Buy Me a Coffee',
     'hero.ownerLink': 'Café owner? See the in-store playback guide ↓',
     'cafe.title': 'For café owners: the right music for your space — and how in-store play works ☕',
     'cafe.lead': 'No need to search — each set is curated for a specific mood and time of day. Before playing anything in your shop, please read the playback and copyright note below.',
@@ -1936,6 +1953,7 @@ html[lang="en"] .footer-tagline { font-family: var(--font-display); font-weight:
     'rel.a6': 'View release — Evening Unwind',
     'footer.blog': 'English Blog',
     'footer.naverblog': 'Korean Blog · Naver Blog',
+    'footer.coffee': 'Buy Me a Coffee · Support the studio',
     'footer.top': 'Back to top ↑'
   };
 
@@ -1999,13 +2017,14 @@ html[lang="en"] .footer-tagline { font-family: var(--font-display); font-weight:
 })();
 </script>
 
-<!-- GA4 outbound click tracking (YouTube · Instagram · Naver Blog · 발매 앨범) -->
+<!-- GA4 outbound click tracking (YouTube · Instagram · Naver Blog · Buy Me a Coffee · 발매 앨범) -->
 <script>
 (function () {
   function platformOf(url) {
     if (url.indexOf('youtube.com') !== -1) return 'youtube';
     if (url.indexOf('instagram.com') !== -1) return 'instagram';
     if (url.indexOf('blog.naver.com') !== -1) return 'naver';
+    if (url.indexOf('buymeacoffee.com') !== -1) return 'buymeacoffee';
     return 'other';
   }
 
