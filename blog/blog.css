@@ -457,6 +457,13 @@ button { font: inherit; color: inherit; }
   .post-card:hover .post-card-cta svg { transform: translateX(3px); }
 }
 
+/* ---------- Earlier guides (blog index) ---------- */
+.earlier { padding-block: 0 clamp(40px, 7vw, 72px); }
+.earlier .sec-head { margin-bottom: clamp(16px, 3vw, 24px); }
+.post-card--compact h2 { font-size: clamp(21px, 3.6vw, 28px); }
+.post-card--compact p { font-size: 15px; }
+.post-card--compact .post-card-body { gap: 10px; }
+
 /* ---------- What you'll find ---------- */
 .hub-section { padding-block: clamp(36px, 6vw, 64px); }
 .hub-section--tint {
@@ -605,6 +612,27 @@ button { font: inherit; color: inherit; }
 }
 .prose a:hover { color: var(--ink); text-decoration-color: var(--ink); }
 
+/* ---------- Editorial figure ---------- */
+.editorial-figure {
+  margin-top: clamp(22px, 4vw, 34px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: var(--surf-shadow);
+  overflow: hidden;
+}
+.editorial-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.editorial-figure figcaption {
+  padding: 12px 18px 14px;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--ink-3);
+}
+
 .article .narrow > h2 {
   margin-top: clamp(36px, 6vw, 56px);
   font-family: var(--font-display);
@@ -620,6 +648,9 @@ button { font: inherit; color: inherit; }
 .article .narrow > h2 + .glance,
 .article .narrow > h2 + .moments,
 .article .narrow > h2 + .tracklist { margin-top: clamp(20px, 3.4vw, 28px); }
+.article .narrow > .moments + .prose,
+.article .narrow > .glance + .prose,
+.article .narrow > .tracklist + .prose { margin-top: clamp(16px, 3vw, 24px); }
 .article h3 {
   margin-top: 22px;
   font-family: var(--font-display);
