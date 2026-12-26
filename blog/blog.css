@@ -611,6 +611,26 @@ button { font: inherit; color: inherit; }
   text-underline-offset: 3px;
 }
 .prose a:hover { color: var(--ink); text-decoration-color: var(--ink); }
+.prose blockquote {
+  padding: 2px 0 2px 20px;
+  border-left: 3px solid var(--gold);
+  font-family: var(--font-display);
+  font-style: italic;
+}
+.prose blockquote p {
+  font-size: clamp(19px, 4.2vw, 23px);
+  line-height: 1.45;
+  color: var(--ink);
+}
+.prose blockquote cite {
+  display: block;
+  margin-top: 8px;
+  font-family: var(--font-sans);
+  font-style: normal;
+  font-size: 14px;
+  letter-spacing: .02em;
+  color: var(--ink-3);
+}
 
 /* ---------- Editorial figure ---------- */
 .editorial-figure {
