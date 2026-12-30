@@ -611,6 +611,18 @@ button { font: inherit; color: inherit; }
   text-underline-offset: 3px;
 }
 .prose a:hover { color: var(--ink); text-decoration-color: var(--ink); }
+.prose ul {
+  margin-top: 1.05em;
+  padding-left: 1.3em;
+  list-style: disc;
+}
+.prose li {
+  font-size: clamp(16.5px, 3.7vw, 18px);
+  line-height: 1.7;
+  color: var(--ink);
+}
+.prose li + li { margin-top: 6px; }
+.prose li::marker { color: var(--gold); }
 .prose blockquote {
   padding: 2px 0 2px 20px;
   border-left: 3px solid var(--gold);
@@ -757,6 +769,12 @@ button { font: inherit; color: inherit; }
   font-size: 15.8px;
   line-height: 1.55;
   color: var(--ink);
+}
+.glance dd a {
+  color: var(--gold-ink);
+  text-decoration: underline;
+  text-decoration-color: rgba(196, 154, 82, .7);
+  text-underline-offset: 3px;
 }
 @media (min-width: 640px) {
   .glance { grid-template-columns: repeat(2, minmax(0, 1fr)); }
